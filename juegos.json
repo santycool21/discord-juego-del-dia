@@ -68,13 +68,14 @@
         483,
         8366,
         2033,
-        2165
+        2165,
+        654
     ],
     "plataformas": [
-        "PlayStation 4",
         "PlayStation 2",
         "Xbox 360",
         "PlayStation 3",
-        "Xbox Series X|S"
+        "Xbox Series X|S",
+        "iOS"
     ]
 }
