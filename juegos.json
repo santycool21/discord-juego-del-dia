@@ -72,13 +72,14 @@
         654,
         280573,
         1028,
-        113111
+        113111,
+        526
     ],
     "plataformas": [
-        "Xbox Series X|S",
         "iOS",
         "PlayStation 4",
         "Game Boy",
-        "PlayStation 4"
+        "PlayStation 4",
+        "Xbox 360"
     ]
 }
