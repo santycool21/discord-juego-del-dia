@@ -74,13 +74,14 @@
         1028,
         113111,
         526,
-        1067
+        1067,
+        1289
     ],
     "plataformas": [
-        "PlayStation 4",
         "Game Boy",
         "PlayStation 4",
         "Xbox 360",
-        "Nintendo 3DS"
+        "Nintendo 3DS",
+        "PlayStation 2"
     ]
 }
