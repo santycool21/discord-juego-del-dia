@@ -76,13 +76,14 @@
         526,
         1067,
         1289,
-        15707
+        15707,
+        151665
     ],
     "plataformas": [
-        "PlayStation 4",
         "Xbox 360",
         "Nintendo 3DS",
         "PlayStation 2",
-        "iOS"
+        "iOS",
+        "Xbox One"
     ]
 }
