@@ -78,13 +78,14 @@
         1289,
         15707,
         151665,
-        22958
+        22958,
+        159119
     ],
     "plataformas": [
-        "Nintendo 3DS",
         "PlayStation 2",
         "iOS",
         "Xbox One",
-        "Nintendo DS"
+        "Nintendo DS",
+        "PlayStation 5"
     ]
 }
