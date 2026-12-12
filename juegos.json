@@ -81,13 +81,14 @@
         22958,
         159119,
         1377,
-        37382
+        37382,
+        39602
     ],
     "plataformas": [
-        "Xbox One",
         "Nintendo DS",
         "PlayStation 5",
         "PlayStation 3",
-        "Nintendo Switch"
+        "Nintendo Switch",
+        "PlayStation 2"
     ]
 }
