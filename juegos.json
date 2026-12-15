@@ -84,13 +84,14 @@
         37382,
         39602,
         2342,
-        990
+        990,
+        101211
     ],
     "plataformas": [
-        "PlayStation 3",
         "Nintendo Switch",
         "PlayStation 2",
         "Nintendo 64",
-        "Xbox 360"
+        "Xbox 360",
+        "PlayStation 4"
     ]
 }
