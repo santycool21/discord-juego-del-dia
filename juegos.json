@@ -86,13 +86,14 @@
         2342,
         990,
         101211,
-        966
+        966,
+        6692
     ],
     "plataformas": [
-        "PlayStation 2",
         "Nintendo 64",
         "Xbox 360",
         "PlayStation 4",
-        "PlayStation 3"
+        "PlayStation 3",
+        "PlayStation"
     ]
 }
