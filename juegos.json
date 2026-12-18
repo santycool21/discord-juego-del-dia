@@ -87,13 +87,14 @@
         990,
         101211,
         966,
-        6692
+        6692,
+        30155
     ],
     "plataformas": [
-        "Nintendo 64",
         "Xbox 360",
         "PlayStation 4",
         "PlayStation 3",
-        "PlayStation"
+        "PlayStation",
+        "Xbox One"
     ]
 }
