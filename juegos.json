@@ -91,13 +91,14 @@
         30155,
         281,
         284,
-        4
+        4,
+        1882
     ],
     "plataformas": [
-        "PlayStation",
         "Xbox One",
         "Xbox",
         "Xbox 360",
-        "Xbox 360"
+        "Xbox 360",
+        "PlayStation 4"
     ]
 }
