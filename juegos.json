@@ -96,13 +96,14 @@
         6247,
         11204,
         122661,
-        5589
+        5589,
+        492
     ],
     "plataformas": [
-        "PlayStation 4",
         "PlayStation 3",
         "PlayStation 3",
         "Xbox One",
-        "Android"
+        "Android",
+        "Xbox 360"
     ]
 }
