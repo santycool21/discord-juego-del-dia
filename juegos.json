@@ -98,13 +98,14 @@
         122661,
         5589,
         492,
-        119308
+        119308,
+        56
     ],
     "plataformas": [
-        "PlayStation 3",
         "Xbox One",
         "Android",
         "Xbox 360",
-        "Xbox Series X|S"
+        "Xbox Series X|S",
+        "Xbox"
     ]
 }
