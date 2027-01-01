@@ -101,13 +101,14 @@
         119308,
         56,
         330,
-        6803
+        6803,
+        10239
     ],
     "plataformas": [
-        "Xbox 360",
         "Xbox Series X|S",
         "Xbox",
         "PlayStation 3",
-        "Xbox One"
+        "Xbox One",
+        "Nintendo Switch"
     ]
 }
