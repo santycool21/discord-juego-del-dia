@@ -102,13 +102,14 @@
         56,
         330,
         6803,
-        10239
+        10239,
+        11119
     ],
     "plataformas": [
-        "Xbox Series X|S",
         "Xbox",
         "PlayStation 3",
         "Xbox One",
+        "Nintendo Switch",
         "Nintendo Switch"
     ]
 }
